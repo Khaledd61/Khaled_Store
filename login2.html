@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khaled Store - تسجيل الدخول</title>
+<link rel="shortcut icon" href="img/product/icon.png" type="image/x-icon">
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: "Cairo", Arial, sans-serif;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    /* خلفية متحركة */
+    #background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+    }
+
+    /* الهيدر */
+    header {
+        background-color: rgba(255, 127, 39, 0.95);
+        color: white;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.6);
+    }
+    header img {
+        width: 50px;
+        height: auto;
+        border-radius: 8px;
+        animation: logoBounce 3s ease-in-out infinite;
+    }
+    @keyframes logoBounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-5px); }
+    }
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    /* منطقة الفورم */
+    .center-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 70px;
+    }
+
+    .container {
+        background: rgba(0,0,0,0.75);
+        max-width: 420px;
+        width: 90%;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(255, 127, 39, 0.5);
+        animation: fadeIn 0.7s ease-in-out;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #ff7f27;
+    }
+    input, select, textarea, button {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ff7f27;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: 0.3s;
+        background-color: rgba(0,0,0,0.7);
+        color: white;
+    }
+    input:focus, select:focus, textarea:focus {
+        border-color: #ff9f5c;
+        outline: none;
+        box-shadow: 0 0 5px rgba(255, 127, 39, 0.8);
+    }
+    button {
+        background-color: #ff7f27;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    button:hover {
+        background-color: #e56e1f;
+        transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div id="background"></div>
+
+<header>
+    <img src="img/product/icon.png" alt="شعار الموقع">
+    <h1>Khaled Store</h1>
+</header>
+
+<div class="center-wrapper">
+    <div class="container">
+        <form id="loginForm">
+            <label>الاسم الثلاثي</label>
+            <input type="text" id="name" placeholder="اكتب اسمك الثلاثي">
+
+            <label>رقم الموبايل</label>
+            <input type="tel" id="phone" placeholder="01xxxxxxxxx">
+
+            <label>البريد الإلكتروني</label>
+            <input type="email" id="email" placeholder="example@email.com">
+
+            <label>المحافظة</label>
+            <select id="governorate">
+                <option value="">اختر المحافظة</option>
+                <option>القاهرة</option>
+                <option>الجيزة</option>
+                <option>الإسكندرية</option>
+                <option>الدقهلية</option>
+                <option>البحيرة</option>
+                <option>الشرقية</option>
+                <option>الغربية</option>
+                <option>المنوفية</option>
+                <option>القليوبية</option>
+                <option>كفر الشيخ</option>
+                <option>دمياط</option>
+                <option>بورسعيد</option>
+                <option>الإسماعيلية</option>
+                <option>السويس</option>
+                <option>شمال سيناء</option>
+                <option>جنوب سيناء</option>
+                <option>المنيا</option>
+                <option>أسيوط</option>
+                <option>سوهاج</option>
+                <option>قنا</option>
+                <option>الأقصر</option>
+                <option>أسوان</option>
+                <option>الوادي الجديد</option>
+                <option>مطروح</option>
+                <option>البحر الأحمر</option>
+                <option>الفيوم</option>
+                <option>بني سويف</option>
+            </select>
+
+            <label>العنوان بالتفصيل</label>
+            <textarea id="address" placeholder="اكتب عنوانك بالتفصيل"></textarea>
+
+            <button type="submit">تسجيل الدخول</button>
+        </form>
+    </div>
+</div>
+
+<!-- ملفات Vanta.js من CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+<script>
+VANTA.NET({
+  el: "#background",
+  mouseControls: true,
+  touchControls: true,
+  gyroControls: false,
+  minHeight: 200.00,
+  minWidth: 200.00,
+  scale: 1.00,
+  scaleMobile: 1.00,
+  color: 0xcc7215,
+  backgroundColor: 0x000000
+});
+</script>
+
+<script>
+    const governorateSelect = document.getElementById("governorate");
+    governorateSelect.addEventListener("focus", function () {
+        this.size = 10;
+    });
+    governorateSelect.addEventListener("blur", function () {
+        this.size = 1;
+    });
+    governorateSelect.addEventListener("change", function () {
+        this.size = 1;
+        this.blur();
+    });
+
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let name = document.getElementById("name").value.trim();
+        let phone = document.getElementById("phone").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let governorate = document.getElementById("governorate").value;
+        let address = document.getElementById("address").value.trim();
+
+        let nameParts = name.split(" ").filter(part => part.length > 0);
+        if (nameParts.length < 3) {
+            alert("⚠ من فضلك أدخل اسمك الثلاثي.");
+            return;
+        }
+
+        if (!name || !phone || !email || !governorate || !address) {
+            alert("⚠ من فضلك املأ جميع البيانات قبل التسجيل.");
+            return;
+        }
+
+        alert("✅ تم تسجيل الدخول بنجاح!");
+    });
+</script>
+
+</body>
+</html>

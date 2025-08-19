@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khaled Store</title>
+      <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style0.css">
+    <link rel="shortcut icon" href="img/product/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    </head>
+<body>
+  
+<nav>
+    <header class=" pb-2 pr-32" >
+
+        <div class="headerLeft">
+            <img src="img/product/icon.png" alt="logo">
+            <h1>Khaled Store</h1>
+        </div>
+
+        <div class="headerMid">
+   
+         <!-- From Uiverse.io by satyamchaudharydev --> 
+<form class="form">
+    <label for="search">
+        <input class="input" type="text" required="" placeholder="Search For Category" id="search" onkeyup="search()">
+
+        <div class="fancy-bg"></div>
+        <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="r-14j79pv r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-4wgw6l r-f727ji r-bnwqim r-1plcrui r-lrvibr">
+                <g>
+                    <path d="M21.53 20.47l-3.66-3.66C19.195 15.24 20 13.214 20 11c0-4.97-4.03-9-9-9s-9 4.03-9 9 4.03 9 9 9c2.215 0 4.24-.804 5.808-2.13l3.66 3.66c.147.146.34.22.53.22s.385-.073.53-.22c.295-.293.295-.767.002-1.06zM3.5 11c0-4.135 3.365-7.5 7.5-7.5s7.5 3.365 7.5 7.5-3.365 7.5-7.5 7.5-7.5-3.365-7.5-7.5z"></path>
+                </g>
+            </svg>
+        </div>
+        <button class="close-btn" type="reset">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+        </button>
+    </label>
+</form>
+
+        </div>
+
+         
+        <div class="headerRight">
+          <div>
+            <button type="submit"><i class="fa-solid fa-heart" onclick="loveIcon()" ></i></button>
+       
+          </div>
+          <div>
+            <button type="submit"><i class="fa-solid fa-cart-shopping mt-0.5" onclick="shopIcon()"></i></button>
+             <p class="p2">0</p>
+          </div>
+
+        </div>
+        
+
+    </header>
+
+    <section id="bottom-header" class="flex shadow-lg pr-32" >
+        <div class="BTNlist">
+            <button onclick="openList()" >
+               <p id="bars"><i class="fa-solid fa-bars"></i></p>
+            <p class="browsCategory">Browse Category</p>
+            </button>
+            <div class="list">
+                              <a href="index.html">Home</a>
+                            <a href="index5.html" >Hot Deals</a>
+                            <a href="index4.html" >Electronics</a>
+                            <a href="index3.html" >Appliances</a>
+                            <a href="index2.html" >Mobiles</a>
+                            <br>
+                         
+                             <a href="login2.html">Login  <i class="fa-solid fa-right-to-bracket"></i></a>
+                             <a href="#">Sign UP <i class="fa-solid fa-user-plus"></i></a>
+                            
+            </div>
+         
+        </div>
+        <div class="links">
+            <a href="index.html" class="aHome">Home</a>
+                            <a href="index5.html" class="aDeals">Hot Deals</a>
+                            <a href="index4.html" class="aElectronics">Electronics</a>
+                            <a href="index3.html" class="aAppliances">Appliances</a>
+                            <a href="index2.html" class="aMobiles">Mobiles</a>
+        </div>
+
+        <div class="login">
+                <a href="login2.html">Login  <i class="fa-solid fa-right-to-bracket"></i></a>
+
+                    <a href="#">Sign UP <i class="fa-solid fa-user-plus"></i></a>
+        </div>
+
+    </section>
+    <section id="hero">
+
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <a href="#"><img src="img/product/banner_home1.png" alt="logo"></a>
+    </div>
+      <div class="swiper-slide">
+ <a href="#"><img src="img/product/banner_home2.png" alt="logo"></a>
+      </div>
+
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+    </section>
+
+
+    <section id="hero2" class="mt-14 grid grid-flow-col grid-rows-1 mx-auto w-fit gap-32">
+      <div>
+     <a href="#" class="link-img">
+      <div><img src="img/product/17.png" alt="logo"></div>
+      <div>
+            <h4>Break desk deals on this</h4>
+      <h3>Up<br>TO <span>70%</span></h3>
+      <h4>Shop Now</h4>
+      </div>
+
+      </a>
+      </div>
+   
+            <div>
+     <a href="#" class="link-img">
+      <div><img src="img/product/24.png" alt="logo"></div>
+      <div>
+            <h4>Break desk deals on this</h4>
+      <h3>Up<br>TO <span>70%</span></h3>
+      <h4>Shop Now</h4>
+      </div>
+
+      </a>
+      </div>
+
+            <div>
+     <a href="#" class="link-img">
+      <div><img src="img/product/17.png" alt="logo"></div>
+      <div>
+            <h4>Break desk deals on this</h4>
+      <h3>Up<br>TO <span>70%</span></h3>
+      <h4>Shop Now</h4>
+      </div>
+
+      </a>
+      </div>
+
+            <div>
+     <a href="#" class="link-img">
+      <div><img src="img/product/24.png" alt="logo"></div>
+      <div>
+            <h4>Break desk deals on this</h4>
+      <h3>Up<br>TO <span>26%</span></h3>
+      <h4>Shop Now</h4>
+      </div>
+
+      </a>
+      </div>
+
+    </section>
+
+    <section id="hero3" class="hero3 mb-10 ">
+        <a href="http://127.0.0.1:5500/index5.html" class="linkTOPage">
+        <div id="topLeftHero3" >
+          <p><i class="fa-solid fa-message"></i></p>
+          
+          <h2 class="read">Hot Deals</h2>
+        </div>
+        </a>
+        <div class="borderBottom"></div>
+        
+      
+        <div class="swiper mySwiper-hero ">
+    <div class="swiper-wrapper ">
+      <div class="swiper-slide swiper-hero ">
+        <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">20%</p>
+        </div>
+        <div>
+          <img src="img/product/9.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>80$</p>
+          <span>100$</span>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="9" data-name="9" data-price="80$">
+
+            <i class="fa-solid fa-cart-shopping" ></i>
+            <span>add to cart</span>
+          </button>
+       
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/11.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="11" data-name="11" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+            
+    
+         
+        </div>
+        </div>
+      </div>
+       <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/5.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd"  onclick="Actions.addToCart(this)" data-id="5" data-name="5" data-price="220$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+         
+        </div>
+        </div>
+       </div>
+        <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">14%</p>
+        </div>
+        <div>
+          <img src="img/product/16.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>600$</p>
+          <span>700$</span>
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="16" data-name="16" data-price="600$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+
+  
+        
+        </div>
+        </div>
+        </div>
+         <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/3.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="3" data-name="3" data-price="220$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+      
+        </div>
+        </div>
+         </div>
+          <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/7.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="7" data-name="7" data-price="220$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+     
+        </div>
+        </div>
+          </div>
+           <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/2.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="2" data-name="2" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+
+           
+        
+       
+        </div>
+        </div>
+           </div>
+        
+    </div>
+        <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+
+    </section>
+
+    <section id="hero3" class="hero3 Electonics mt-18">
+      <a href="http://127.0.0.1:5500/index4.html"  class="linkTOPage">
+        <div id="topLeftHero3" >
+          <p><i class="fa-solid fa-message"></i></p>
+     
+          <h2 class="read">Electronics</h2>
+        </div>
+        </a>
+        <div class="borderBottom"></div>
+       
+        <div class="swiper mySwiper-hero ">
+    <div class="swiper-wrapper ">
+      <div class="swiper-slide swiper-hero ">
+        <div class="hero3-shadow">
+      
+        <div>
+          <img src="img/product/0.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>350$</p>
+          
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="0" data-name="0" data-price="350$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+          
+          
+      
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/2.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="2" data-name="2" data-price="220$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+
+        
+        </div>
+        </div>
+      </div>
+       <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+                   <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/5.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="5" data-name="5" data-price="220$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+        </div>
+        </div>
+       </div>
+        <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+   
+        <div>
+          <img src="img/product/10.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>600$</p>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="10" data-name="10" data-price="600$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+        </div>
+        </div>
+        </div>
+         <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/3.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="3" data-name="3" data-price="220$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+ 
+        </div>
+        </div>
+         </div>
+          <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/7.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="7" data-name="7" data-price="220$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+        </div>
+        </div>
+          </div>
+           <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+     
+        <div>
+          <img src="img/product/12.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="12" data-name="12" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+
+ 
+       
+        </div>
+        </div>
+           </div>
+        
+    </div>
+        <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+    </section>
+
+    
+    <section id="hero3" class="hero3 Appliances mt-18">
+      <a href="http://127.0.0.1:5500/index3.html"  class="linkTOPage">
+        <div id="topLeftHero3" >
+          <p><i class="fa-solid fa-message"></i></p>
+          
+          <h2 class="read">Appliances</h2>
+        </div>
+        </a>
+        <div class="borderBottom"></div>
+       
+        <div class="swiper mySwiper-hero ">
+    <div class="swiper-wrapper ">
+      <div class="swiper-slide swiper-hero ">
+        <div class="hero3-shadow">
+      
+        <div>
+          <img src="img/product/14.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>350$</p>
+          
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="14" data-name="14" data-price="350$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">14%</p>
+        </div>
+        <div>
+          <img src="img/product/16.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>600$</p>
+          <span>700$</span>
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="16" data-name="16" data-price="600$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+     
+        </div>
+        </div>
+      </div>
+       <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div>
+          <img src="img/product/22.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>450$</p>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="22" data-name="22" data-price="450$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+       
+        </div>
+        </div>
+       </div>
+        <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+   
+        <div>
+          <img src="img/product/19.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>70$</p>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="19" data-name="19" data-price="70$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+           
+       
+        </div>
+        </div>
+        </div>
+         <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+      
+        <div>
+          <img src="img/product/20.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>100$</p>
+         
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="20" data-name="20" data-price="100$">
+
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+
+
+        </div>
+        </div>
+         </div>
+          <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+        
+        <div>
+          <img src="img/product/21.png" alt="logo" class="hero3-img  ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>140$</p>
+        
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="21" data-name="21" data-price="140$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+        </div>
+        </div>
+          </div>
+           <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+     
+        <div>
+          <img src="img/product/23.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="23" data-name="23" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+
+    
+        </div>
+        </div>
+           </div>
+        
+    </div>
+        <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+    </section>
+
+     <section id="hero3" class="hero3 Mobiles mt-18">
+        <a href="http://127.0.0.1:5500/index2.html" class="linkTOPage">
+        <div id="topLeftHero3" >
+          <p><i class="fa-solid fa-message"></i></p>
+         
+          <h2 class="read">Mobiles</h2>
+        </div>
+        </a>
+        <div class="borderBottom"></div>
+       
+        <div class="swiper mySwiper-hero ">
+    <div class="swiper-wrapper ">
+      <div class="swiper-slide swiper-hero ">
+        <div class="hero3-shadow">
+
+        <div>
+          <img src="img/product/6.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>380$</p>
+ 
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="6" data-name="6" data-price="380$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+       
+        </div>
+        </div>
+      </div>
+      <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+        <div >
+          <p class="hero3-descount">26%</p>
+        </div>
+        <div>
+          <img src="img/product/11.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+          <span>300$</span>
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="11" data-name="11" data-price="220$">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+
+   
+        </div>
+        </div>
+      </div>
+       <div class="swiper-slide swiper-hero ">
+                <div class="hero3-shadow">
+       
+        <div>
+          <img src="img/product/4.png" alt="logo" class="hero3-img">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+        
+        </div>
+        <div class="flex gap-4">
+         <button class="addd" onclick="Actions.addToCart(this)" data-id="4" data-name="4" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+         </button>
+          
+       
+        </div>
+        </div>
+       </div>
+        <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+       
+        <div>
+          <img src="img/product/1.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>100$</p>
+        
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="1" data-name="1" data-price="100$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+            
+     
+        </div>
+        </div>
+        </div>
+         <div class="swiper-slide swiper-hero ">
+                  <div class="hero3-shadow">
+      
+        <div>
+          <img src="img/product/8.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>120$</p>
+        
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="8" data-name="8" data-price="120$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+            
+        
+        </div>
+        </div>
+         </div>
+          <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+      
+        <div>
+          <img src="img/product/15.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+      
+        </div>
+        <div class="flex gap-4">
+        <button class="addd" onclick="Actions.addToCart(this)" data-id="15" data-name="15" data-price="220$">
+          <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+        </button>
+      
+     
+        </div>
+        </div>
+          </div>
+           <div class="swiper-slide swiper-hero ">
+                    <div class="hero3-shadow">
+       
+        <div>
+          <img src="img/product/18.png" alt="logo" class="hero3-img ">
+        </div>
+        <div class="hero3-stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="hero3-lorem">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur culpa officia repudiandae deserunt qui corporis?</p>
+        </div>
+        <div class="hero3-price flex">
+          <p>220$</p>
+         
+        </div>
+        <div class="flex gap-4">
+          <button class="addd" onclick="Actions.addToCart(this)" data-id="18" data-name="18" data-price="220$">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>add to cart</span>
+          </button>
+       
+      
+        </div>
+        </div>
+           </div>
+        
+    </div>
+        <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+    </section>
+
+
+
+    
+    <section id="footer">
+      
+<div class="content">
+    <h2>Khaled Store</h2>
+    <h2>Khaled Store</h2>
+  </div>
+  <div class="pages">
+<ul class="example-1">
+  <li class="icon-content">
+    <a
+      href="https://www.facebook.com/?locale=ar_AR" target="_blank"
+      aria-label="Spotify"
+      data-social="spotify"
+      class="link"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+        <path
+          d="M29.059 15.085C29.058 7.322 22.764 1.028 15 1.028S0.941 7.323 0.941 15.087c0 6.989 5.1 12.787 11.781 13.875l0.081 0.011V19.15H9.232v-4.065h3.57v-3.096a4.962 4.962 0 0 1 5.329 -5.469l-0.017 -0.001c1.124 0.016 2.212 0.115 3.273 0.292l-0.126 -0.018v3.459h-1.774a2.033 2.033 0 0 0 -2.291 2.204l-0.001 -0.008v2.636h3.899l-0.623 4.065h-3.276v9.823c6.762 -1.101 11.862 -6.899 11.863 -13.888"
+          fill="currentColor"
+        ></path>
+      </svg>
+    </a>
+    <div class="tooltip">Facebook</div>
+  </li>
+  <li class="icon-content">
+    <a
+      href="https://www.instagram.com/" target="_blank"
+      aria-label="Pinterest"
+      data-social="pinterest"
+      class="link"
+    >
+      <svg version="1.1" viewBox="0 0 100 100" xml:space="preserve">
+        <path
+          d="M60 45a15 15 0 1 0 -4.395 10.61A14.4 14.4 0 0 0 60 45.225l-0.004 -0.237zm8.1 0a23.006 23.006 0 1 1 -6.738 -16.347 22.2 22.2 0 0 1 6.742 15.96l-0.004 0.41v-0.02zm6.327 -24.022v0.008a5.4 5.4 0 1 1 -1.582 -3.818 5.177 5.177 0 0 1 1.556 3.705v0.11zm-29.4 -12.9 -4.482 -0.03q-4.072 -0.03 -6.184 0t-5.655 0.176a47.143 47.143 0 0 0 -6.312 0.638l0.273 -0.038a23.571 23.571 0 0 0 -4.362 1.136l0.16 -0.052a15.446 15.446 0 0 0 -8.52 8.452l-0.038 0.102a22.543 22.543 0 0 0 -1.065 4.062l-0.02 0.138a45 45 0 0 0 -0.597 5.96l-0.004 0.08q-0.147 3.548 -0.176 5.655t0 6.184 0.03 4.482 -0.03 4.482 0 6.184 0.176 5.655c0.075 2.193 0.292 4.275 0.638 6.312l-0.038 -0.273a23.571 23.571 0 0 0 1.136 4.362l-0.052 -0.16a15.446 15.446 0 0 0 8.452 8.52l0.102 0.038c1.192 0.446 2.606 0.82 4.062 1.065l0.138 0.02c1.758 0.308 3.84 0.525 5.955 0.597l0.08 0.004q3.548 0.147 5.655 0.176t6.184 0l4.455 -0.09 4.482 0.03q4.072 0.03 6.184 0t5.655 -0.176a47.143 47.143 0 0 0 6.312 -0.638l-0.273 0.038a23.571 23.571 0 0 0 4.362 -1.136l-0.16 0.052a15.446 15.446 0 0 0 8.52 -8.452l0.038 -0.102c0.446 -1.192 0.82 -2.606 1.065 -4.062l0.02 -0.138c0.308 -1.758 0.525 -3.84 0.597 -5.955l0.004 -0.08q0.147 -3.548 0.176 -5.655t0 -6.184 -0.03 -4.482 0.03 -4.482 0 -6.184 -0.176 -5.655a47.143 47.143 0 0 0 -0.638 -6.312l0.038 0.273a23.743 23.743 0 0 0 -1.136 -4.362l0.052 0.16a15.446 15.446 0 0 0 -8.452 -8.52l-0.102 -0.038a22.543 22.543 0 0 0 -4.062 -1.065l-0.138 -0.02a45 45 0 0 0 -5.955 -0.597l-0.08 -0.004q-3.548 -0.147 -5.655 -0.176t-6.184 0zM90 45q0 13.418 -0.3 18.574a24.9 24.9 0 0 1 -26.194 26.13l0.06 0.004q-5.157 0.3 -18.574 0.3t-18.574 -0.3A24.9 24.9 0 0 1 0.286 63.514l-0.004 0.06q-0.3 -5.157 -0.3 -18.574t0.3 -18.574A24.9 24.9 0 0 1 26.478 0.297l-0.058 -0.005q5.157 -0.3 18.574 -0.3t18.574 0.3a24.9 24.9 0 0 1 26.13 26.194l0.004 -0.06Q90 31.578 90 45"
+          fill="currentColor"
+        ></path>
+      </svg>
+    </a>
+    <div class="tooltip">Instagram</div>
+  </li>
+  <li class="icon-content">
+    <a
+      href="https://x.com/" target="_blank"
+      aria-label="Dribbble"
+      data-social="dribbble"
+      class="link"
+    >
+      <svg version="1.1" viewBox="0 0 100 100">
+        <path
+          d="M53.564 38.947 87.066 0h-7.941L50.033 33.816 26.801 0H0l35.136 51.137L0 91.977h7.941l30.722 -35.712 24.54 35.712H90L53.561 38.947zM42.686 51.588l-3.56 -5.093L10.8 5.977h12.194l22.86 32.699 3.56 5.093 29.714 42.503H66.935L42.686 51.591z"
+          fill="currentColor"
+        ></path>
+      </svg>
+    </a>
+    <div class="tooltip">Twitter</div>
+  </li>
+  <li class="icon-content">
+    <a
+      href="https://mail.google.com/mail/u/0/" target="_blank"
+      aria-label="Telegram"
+      data-social="telegram"
+      class="link"
+    >
+      <svg version="1.1" viewBox="0 0 100 100">
+        <path
+          d="M20 80A12 12 0 0 1 8 68v-40A12 12 0 0 1 20 16h56A12 12 0 0 1 88 28v40A12 12 0 0 1 76 80zm10.5 -47.12a4 4 0 1 0 -5.001 6.24l15.001 12.004a12 12 0 0 0 15.001 0l15.001 -12a4 4 0 1 0 -5.001 -6.247l-15.001 12a4 4 0 0 1 -5.001 0z"
+          fill="currentColor"
+        ></path>
+      </svg>
+    </a>
+    <div class="tooltip">Mail</div>
+  </li>
+</ul>
+  </div>
+  
+    <div class="times">
+  <h3>WORKING HOURS</h3>
+  <p>8:00 am to 11:00 pm Weekdays</p>
+  <p>11:00 am to 1;00 am Weekends</p>
+  </div>
+  <div class="location">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4885.854470295233!2d31.697023436431653!3d30.013300721385512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1457f53d333e6c3f%3A0xe8fe37262be8a373!2z2KfZhNio2LHYrCDYp9mE2KPZitmC2YjZhtmK!5e0!3m2!1sar!2seg!4v1754498204112!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+
+
+    </section>
+
+   <section>
+    <div id="scroll">
+    <p>^</p>
+    </div>
+   </section>
+
+
+   <section>
+  <div class="shopPage">
+ 
+
+  </div>
+  
+  
+   </section>
+
+      <section>
+  <div class="lovePage">
+<tbody>
+
+</tbody>
+  </div>
+  
+   </section>
+
+
+
+
+</nav>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js.js"></script>
+<script src="main.js"></script>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/taos@1.0.4/dist/taos.min.js"></script>
+<script>
+  TAOS.init();
+</script>
+
+</body>
+</html>
+
+
+
